@@ -7,7 +7,7 @@ with open("README.md", encoding="utf-8") as f:
     long_description = f.read()
 
 setup(
-    name="pylive",
+    name="pylive-realtime",
     version="1.0.0",
     author="nano3",
     author_email="",
